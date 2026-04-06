@@ -51,7 +51,7 @@ require_once $publicPath . '/index.php';
 </IfModule>
 ```
 
-## 3. Buat file `.htaccess` pada public folder.
+## 3. Ganti isi file `.htaccess` pada public folder.
 
 ```php
 <IfModule mod_rewrite.c>
