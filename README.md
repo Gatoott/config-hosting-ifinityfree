@@ -1,6 +1,6 @@
 # 1. Cara penggunaan
 
-## 1.1. Buat file `index.php` pada root folder.
+## 1.1. Buat file `index.php` pada folder htdocs.
 
 ```php
 <?php
@@ -24,7 +24,7 @@ require_once $publicPath . '/index.php';
 
 ```
 
-## 1.2. Buat file `.htaccess` pada root folder.
+## 1.2. Buat file `.htaccess` pada folder htdocs.
 
 ```php
 <IfModule mod_rewrite.c>
